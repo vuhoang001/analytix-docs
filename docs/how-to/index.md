@@ -73,6 +73,7 @@ flowchart LR
 
 | Tôi muốn… | Trang |
 |:---|:---|
+| **thêm MCP vào agent và làm việc với server15** | [Kết nối agent với MCP và làm việc với server15](./mcp/ket-noi-agent-va-lam-viec-voi-server15.md) |
 | mô tả bằng lời thay vì bấm chuột | [Bật dịch vụ MCP](./mcp/bat-mcp.md) |
 | mở dịch vụ MCP ra ngoài máy của tôi | [Đổi xác thực MCP sang JWT](./mcp/mcp-doi-sang-jwt.md) |
 | xem trợ lý gọi được những gì | [Công cụ MCP](../reference/mcp-cong-cu.md) |
